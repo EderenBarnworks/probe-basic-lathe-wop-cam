@@ -1,0 +1,10 @@
+;Example metric lathe tool table. Offsets 0 = not measured - touch off every tool on your machine.
+;The comments are what the WOP CAM tab uses to find the tool type when TOOL_TYPES is not set.
+T1   P1   X+0.000000 Z+0.000000 I+87.000000  J+32.000000  D+0.800000  Q2 ; SDJCR DCGX 070204 R0.4 turning right
+T2   P2   X+0.000000 Z+0.000000 I+95.000000  J+175.000000 D+0.800000  Q1 ; SCLCL CCGX 060204 R0.4 turning left
+T3   P3   X+0.000000 Z+0.000000 I+107.500000 J+72.500000  D+0.800000  Q6 ; SVVCN VCGT 110304 R0.4 neutral
+T20  P20  X+0.000000 Z+0.000000 I+275.000000 J+355.000000 D+0.800000  Q3 ; boring bar S12M-SCLCR06 CCGX 060204 R0.4
+T30  P30  X+0.000000 Z+0.000000 I+90.000000  J+90.000000  D+0.400000  Q2 ; grooving tool 3 mm R0.2
+T40  P40  X+0.000000 Z+0.000000 I+120.000000 J+60.000000  D+0.000000  Q6 ; thread 60 deg 16ER A60
+T50  P50  X+0.000000 Z+0.000000 I+0.000000   J+0.000000   D+10.000000 Q9 ; drill 10 mm
+T60  P60  X+0.000000 Z+0.000000 I+90.000000  J+90.000000  D+0.400000  Q3 ; internal grooving tool R0.2
